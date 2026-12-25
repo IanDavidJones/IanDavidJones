@@ -16,7 +16,24 @@ I'm interested in understanding how things work, asking better questions and usi
 - Process and workflow improvement
 
 ## Selected projects
-[![New York State Environmental Spill Analysis](NYS_Environmental_Spill_Analysis_Preview.png)](https://github.com/IanDavidJones/NYS-Environmental-Spill-Analysis)
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/IanDavidJones/NYS-Environmental-Spill-Analysis">
+        <img src="NYS_Environmental_Spill_Analysis_Preview.png"
+             alt="New York State Environmental Spill Analysis"
+             width="100%">
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/IanDavidJones/Denver-Crime-Forecasting">
+        <img src="Denver_Crime_Forecasting_Preview.png"
+             alt="Denver Crime Forecasting"
+             width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### Search and AI Discoverability Assessment
 

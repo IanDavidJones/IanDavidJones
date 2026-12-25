@@ -16,6 +16,7 @@ I'm interested in understanding how things work, asking better questions and usi
 - Process and workflow improvement
 
 ## Selected projects
+[![New York State Environmental Spill Analysis](NYS_Environmental_Spill_Analysis_Preview.png)](https://github.com/IanDavidJones/NYS-Environmental-Spill-Analysis)
 
 ### Search and AI Discoverability Assessment
 

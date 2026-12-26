@@ -16,7 +16,17 @@ I'm interested in understanding how things work, asking better questions and usi
 - Process and workflow improvement
 
 ## Selected projects
+
 <table>
+  <tr>
+    <td colspan="2">
+      <a href="https://github.com/IanDavidJones/DigitalDiscoverabilityFramework">
+        <img src="https://raw.githubusercontent.com/IanDavidJones/DigitalDiscoverabilityFramework/main/assets/repository_thumbnail.png"
+             alt="Digital Discoverability Framework"
+             width="100%">
+      </a>
+    </td>
+  </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/IanDavidJones/NYS-Environmental-Spill-Analysis">
@@ -35,13 +45,17 @@ I'm interested in understanding how things work, asking better questions and usi
   </tr>
 </table>
 
-### Search and AI Discoverability Assessment
+### Digital Discoverability Framework
 
-Recently completed a structured assessment of an educational resource's discoverability across conventional search engines and generative AI platforms.
+An independently developed research framework for assessing how organizations, products and expertise are discovered across conventional search engines and generative AI platforms.
 
-The project combined research design, standardized testing, evidence collection, data classification, Python analysis, visualization, quality assurance and commercial interpretation.
+The initial anonymized case study examined seven platforms, six search query scenarios, 42 analytical cases and 370 source records.
 
-*Portfolio materials are in development.*
+The project combines research design, standardized testing, evidence collection, data classification, Python analysis, visualization, quality assurance and commercial interpretation.
+
+The published repository includes the complete anonymized assessment, research methodology, analytical datasets and reproducible Python tools. All four published analytical figures were reproduced byte-for-byte in the verified reference environment.
+
+[Explore the framework](https://github.com/IanDavidJones/DigitalDiscoverabilityFramework) · [Read the anonymized assessment](https://github.com/IanDavidJones/DigitalDiscoverabilityFramework/blob/main/case_studies/case_a/Case_A_Full_Report_V1.1.pdf)
 
 ### Other projects
 

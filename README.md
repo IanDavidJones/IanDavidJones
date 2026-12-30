@@ -1,3 +1,4 @@
+
 # Hi, I'm Ian
 
 **Engineering · Commercial Operations · Applied Analytics**
@@ -23,6 +24,15 @@ I'm interested in understanding how things work, asking better questions and usi
       <a href="https://github.com/IanDavidJones/DigitalDiscoverabilityFramework">
         <img src="https://raw.githubusercontent.com/IanDavidJones/DigitalDiscoverabilityFramework/main/assets/repository_thumbnail.png"
              alt="Digital Discoverability Framework"
+             width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <a href="https://github.com/IanDavidJones/PharmaMarketingTools">
+        <img src="PharmaMarketingTools_Thumbnail.png"
+             alt="Pharma Marketing Tools"
              width="100%">
       </a>
     </td>
@@ -56,6 +66,20 @@ The project combines research design, standardized testing, evidence collection,
 The published repository includes the complete anonymized assessment, research methodology, analytical datasets and reproducible Python tools. All four published analytical figures were reproduced byte-for-byte in the verified reference environment.
 
 [Explore the framework](https://github.com/IanDavidJones/DigitalDiscoverabilityFramework) · [Read the anonymized assessment](https://github.com/IanDavidJones/DigitalDiscoverabilityFramework/blob/main/case_studies/case_a/Case_A_Full_Report_V1.1.pdf)
+
+### Pharma Marketing Tools
+
+An independently developed analytical portfolio exploring applications of Python, synthetic healthcare data and machine learning to pharmaceutical marketing and commercial operations.
+
+The featured healthcare professional engagement segmentation demonstration models 1,000 synthetic healthcare professionals across multiple communication channels, incorporating behavioral characteristics and contextual access constraints.
+
+The project demonstrates synthetic data generation, feature engineering, principal component analysis, K-means clustering, model selection, stability assessment, data visualization and commercial interpretation.
+
+Originally developed in 2019 and modernized in December 2026, the demonstration includes a reproducible analytical notebook, supporting datasets and six analytical figures.
+
+The synthetic-data demonstration illustrates analytical methods and potential business applications without making empirical claims about actual healthcare professionals or pharmaceutical markets.
+
+[Explore the repository](https://github.com/IanDavidJones/PharmaMarketingTools) · [View the demonstration notebook](https://github.com/IanDavidJones/PharmaMarketingTools/blob/master/notebooks/HCP_Engagement_Segmentation_Demonstration.ipynb)
 
 ### Other projects
 
